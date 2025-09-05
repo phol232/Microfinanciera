@@ -1,0 +1,30 @@
+# Archivos y carpetas de compilación
+/build
+/app/build
+
+# Archivos de configuración local
+local.properties
+
+# Archivos de Gradle
+.gradle
+**/build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# Archivos de log y temporales
+*.log
+*.tmp
+*.temp
+*.swp
+
+# Archivos de sistema operativo
+.DS_Store
+Thumbs.db
+
+# Archivos de Android Studio/IntelliJ
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+
+# Archivos de caché
